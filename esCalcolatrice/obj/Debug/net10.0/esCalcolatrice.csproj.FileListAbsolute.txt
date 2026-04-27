@@ -1,0 +1,15 @@
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\esCalcolatrice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\esCalcolatrice.AssemblyInfoInputs.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\esCalcolatrice.AssemblyInfo.cs
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\esCalcolatrice.csproj.CoreCompileInputs.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\esCalcolatrice.sourcelink.json
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\bin\Debug\net10.0\esCalcolatrice.exe
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\bin\Debug\net10.0\esCalcolatrice.deps.json
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\bin\Debug\net10.0\esCalcolatrice.runtimeconfig.json
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\bin\Debug\net10.0\esCalcolatrice.dll
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\bin\Debug\net10.0\esCalcolatrice.pdb
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\esCalcolatrice.dll
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\refint\esCalcolatrice.dll
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\esCalcolatrice.pdb
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\esCalcolatrice.genruntimeconfig.cache
+C:\Users\graus\Desktop\Scuola\Informatica\Teoria\C#\esCalcolatrice\esCalcolatrice\obj\Debug\net10.0\ref\esCalcolatrice.dll
